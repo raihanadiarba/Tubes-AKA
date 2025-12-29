@@ -6,7 +6,7 @@
 - Universitas: Telkom University Purwokerto
 - Anggota Kelompok:
   - RENDHI (103112400148)
-  - RAIHAN ADI ARBA (1031124)
+  - RAIHAN ADI ARBA (103112400071)
   - RASYA SYAHRI RAMADHAN (103112430189)
 
 ## Ringkasan
