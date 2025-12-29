@@ -15,8 +15,8 @@ Studi kasus ini mensimulasikan proses pencarian kredensial pada dataset databrea
 Eksperimen dijalankan pada dataset CSV berukuran besar dengan kolom minimal: `url, username, password`. Tiap baris diperlakukan sebagai satu kandidat kombinasi kredensial.
 
 ## Struktur Proyek
-- `tubesaka.ipynb` — Notebook utama untuk menjalankan eksperimen (direkomendasikan via Google Colab).
-- `tubesaka.py` — Versi script dari notebook (mengandung kode yang spesifik Colab pada bagian awal).
+- `tubesaka.ipynb` — Notebook utama untuk melakukan pengujian.
+- `tubesaka.py` — Versi script dari notebook.
 - `dataset.csv` — Dataset uji (format: `url,username,password`).
 
 ## Dataset
