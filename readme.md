@@ -22,4 +22,5 @@ Eksperimen dijalankan pada dataset CSV berukuran besar dengan kolom minimal: `ur
 ## Dataset
 - Mohon maaf, berkas `dataset.csv` tidak disertakan langsung di repository ini karena melebihi batas ukuran unggah GitHub (≈100 MB per berkas). Kami menyediakannya melalui Google Drive:
   - Link unduhan: https://drive.google.com/drive/folders/1RmzCYzinAgtOjYCjZ8LvmdOfAkYmjXjX?usp=share_link
-  - Bukti kegagalan unggah tangkapan layar `Screenshot 2025-12-29 at 22.23.38.png`.
+- Bukti kegagalan unggah tangkapan layar  
+  ![Bukti kegagalan unggah](https://raw.githubusercontent.com/raihanadiarba/Tubes-AKA/main/Screenshot%202025-12-29%20at%2022.23.38.png)
